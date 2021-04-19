@@ -15,3 +15,5 @@ Task: Приложение для смартфона.
 [Модель](https://cacoo.com/diagrams/U8ejgkdDd8m3Je6K/73061)
 
 [Диаграмма](https://cacoo.com/diagrams/S6Bub6tRzzjavqpD/55645)
+
+Team: Андрейчук, Бондарь, Ратахин
